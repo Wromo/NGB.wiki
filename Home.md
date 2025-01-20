@@ -2,6 +2,8 @@
 Next Generation Blockchain
 Global Coin Network
 
+## **Certificate Authority (CA) + Directed Acyclic Graph (DAG),  is more efficient than blockchain.**
+
 e.g. COIN = BETACOIN
 
 ---
